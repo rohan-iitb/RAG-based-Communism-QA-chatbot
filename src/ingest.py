@@ -3,7 +3,7 @@ import pickle
 from langchain_community.document_loaders import PyPDFLoader
 from preprocess import clean_text
 
-RAW_PATH = r"C:\Users\naska\OneDrive\Desktop\github\chatbot\data\raw"
+RAW_PATH = r"data\raw"
 OUTPUT_PATH = "data/cleaned/documents.pkl"
 
 def load_documents(base_path=RAW_PATH):

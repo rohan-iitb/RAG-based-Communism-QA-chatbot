@@ -73,32 +73,4 @@ Answer:
     )
 
     return chain
-    # def format_docs(docs):
-    #     context = "\n\n".join(d.page_content for d in docs)
-    #     return context, docs
-
-    # def unpack(x):
-    #     context, docs = x
-    #     return {
-    #         "context": context,
-    #         "question": x["question"],
-    #         "docs": docs
-    #     }
-
-    # chain = (
-    #     {
-    #         "context": retriever,
-    #         "question": RunnablePassthrough()
-    #     }
-    #     | (lambda x: {
-    #         "context": "\n\n".join(d.page_content for d in x["context"]),
-    #         "docs": x["context"],
-    #         "question": x["question"]
-    #     })
-    #     | {
-    #         "answer": prompt | llm | StrOutputParser(),
-    #         "docs": lambda x: x["docs"]
-    #     }
-    # )
-
-    # return chain
+    
