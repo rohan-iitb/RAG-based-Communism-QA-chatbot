@@ -1,0 +1,51 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --------------------
+# Virtual Environments
+# --------------------
+venv/
+.env/
+.env.*
+.venv/
+miniconda3/
+conda-meta/
+
+# --------------------
+# Secrets
+# --------------------
+*.key
+*.pem
+
+# --------------------
+# Data
+# --------------------
+data/raw/
+data/cleaned/
+*.pdf
+*.pkl
+
+# --------------------
+# Vector Stores
+# --------------------
+vectorstore/
+*.faiss
+*.index
+
+# --------------------
+# Logs & Cache
+# --------------------
+*.log
+.streamlit/
+
+# --------------------
+# OS / Editor
+# --------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
