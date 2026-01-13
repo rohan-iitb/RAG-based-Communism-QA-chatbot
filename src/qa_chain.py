@@ -6,19 +6,6 @@ from langchain_core.runnables import RunnablePassthrough, RunnableLambda
 from langchain_core.output_parsers import StrOutputParser
 
 def load_rag_chain(retriever):
-    # embeddings = HuggingFaceEmbeddings(
-    #     model_name="sentence-transformers/all-MiniLM-L6-v2"
-    # )
-
-    # vectorstore = FAISS.load_local(
-    #     "vectorstore/faiss_index",
-    #     embeddings,
-    #     allow_dangerous_deserialization=True
-    # )
-
-    # retriever = vectorstore.as_retriever(
-    #     search_kwargs={"k": 4}
-    # )
 
     prompt = ChatPromptTemplate.from_template("""
 You are an academically neutral assistant specializing in political economy and social theory.
